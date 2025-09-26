@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First GitHub Website!</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f0f8ff;
+        }
+        h1 {
+            color: #333;
+        }
+        .fun-section {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>🎉 Welcome to My Website!</h1>
+    
+    <div class="fun-section">
+        <h2>About Me</h2>
+        <p>This is my first website hosted on GitHub Pages!</p>
+    </div>
+    
+    <div class="fun-section">
+        <h2>My Hobbies</h2>
+        <ul>
+            <li>Learning to code</li>
+            <li>Exploring GitHub</li>
+            <li>Building cool stuff</li>
+        </ul>
+    </div>
+    
+    <div class="fun-section">
+        <h2>Visit Count</h2>
+        <p id="visitCount">Loading...</p>
+    </div>
+
+    <script>
+        // Simple visit counter
+        let visits = localStorage.getItem('pageVisits') || 0;
+        visits++;
+        localStorage.setItem('pageVisits', visits);
+        document.getElementById('visitCount').textContent = 
+            `You've visited this page ${visits} times!`;
+    </script>
+</body>
+</html>
