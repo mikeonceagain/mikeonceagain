@@ -1,4 +1,11 @@
-## Hi there 👋
+# Michael Salvatory Marenge
+Kiswahili teacher, Swahili–English translator and proofreader, with an LLB.
+Based in Dar es Salaam, Tanzania.
+
+- Portfolio: [paste your portfolio link]
+- LinkedIn: https://www.linkedin.com/in/michael-salvatory-b9b33a451
+- Email: michaelsalvatory123@gmail.com
+
 
 <!--
 **mikeonceagain/mikeonceagain** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
